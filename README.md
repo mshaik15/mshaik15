@@ -10,7 +10,7 @@ rehan@github<br>
 
 <p>
 <samp>
-Education: Mechatronics Engineering Student @ The University of Waterloo<br>
+Education: Mechatronics Engineering @ The University of Waterloo<br>
 Focus: Robot Learning &amp; Perception<br>
 Interests: Physical AI, R&amp;D, World Models
 </samp>
