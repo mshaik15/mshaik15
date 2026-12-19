@@ -1,8 +1,4 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/fuji.gif">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/fuji-light.gif">
-  <img align="left" width="340" src="./assets/fuji.gif">
-</picture>
+<img align="left" width="340" src="./assets/fuji.gif">
 
 <pre>
 rehan@github
