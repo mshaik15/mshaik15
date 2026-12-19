@@ -1,25 +1,33 @@
-<img align="left" width="340" src="./assets/fuji.gif">
-
-<pre>
-rehan@github
+<img align="left" width="340" src="./assets/fuji-padded.gif">
+<!-- 
+<div>
+<samp>
+rehan@github<br>
 ─────────────────────────────────
-</pre>
+</samp> -->
 
 <h3>Mohammed Rehan</h3>
 
-<code>Education: .... [University]</code><br>
-<code>Focus: ........ Robotics & Simulation</code><br>
-<code>Interests: .... Physical AI, R&D</code><br>
+<p>
+<samp>
+Education: Mechatronics Engineering Student @ The University of Waterloo<br>
+Focus: Robot Learning &amp; Perception<br>
+Interests: Physical AI, R&amp;D, World Models
+</samp>
+</p>
 
-<br>
+<p>
+<samp>Contact ─────────────────────────</samp>
+</p>
 
-<pre>
-Contact ─────────────────────────
-</pre>
+<p>
+<samp>
+<!-- Portfolio: .... <a href="YOUR_URL">Website</a><br> -->
+LinkedIn: <a href="https://www.linkedin.com/in/mrs15/">Profile</a><br>
+Twitter: <a href="https://x.com/mrehan_15">Profile</a><br>
+Email: <a href="mailto:mrashaik@uwaterloo.ca">mrashaik [at] uwaterloo [dot] ca</a>
+</samp>
+</p>
+</div>
 
-<code>Portfolio: .... <a href="YOUR_URL">Website</a></code><br>
-<code>LinkedIn: ..... <a href="YOUR_URL">Profile</a></code><br>
-<code>Twitter: ...... <a href="YOUR_URL">Profile</a></code><br>
-<code>Email: ........ <a href="mailto:YOUR_EMAIL">Email Address</a></code><br>
-
-<br clear="left">
+<br clear="all">
