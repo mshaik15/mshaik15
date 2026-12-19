@@ -1,46 +1,29 @@
-<table>
-<tr>
-<td width="40%" valign="middle">
-
 <picture>
-  <source
-    media="(prefers-color-scheme: dark)"
-    srcset="./assets/fuji.gif">
-  <source
-    media="(prefers-color-scheme: light)"
-    srcset="./assets/fuji-light.gif">
-  <img
-    src="./assets/fuji.gif"
-    alt="Mount Fuji ASCII Animation"
-    width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/fuji.gif">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/fuji-light.gif">
+  <img align="left" width="340" src="./assets/fuji.gif">
 </picture>
 
-</td>
-<td width="60%" valign="middle">
-
-<code>rehan@github</code>
-
-<hr>
-
-<h1>Mohammed Rehan</h1>
-
 <pre>
-Education: .... [University]
-Focus: ........ Robotics & Simulation
-Interests: .... Physical AI, R&D
+rehan@github
+─────────────────────────────────
 </pre>
 
-<code>Contact</code>
+<h3>Mohammed Rehan</h3>
 
-<hr>
+<code>Education: .... [University]</code><br>
+<code>Focus: ........ Robotics & Simulation</code><br>
+<code>Interests: .... Physical AI, R&D</code><br>
+
+<br>
 
 <pre>
-Portfolio: .... <a href="YOUR_URL">Website</a>
-LinkedIn: ..... <a href="YOUR_URL">Profile</a>
-Twitter: ...... <a href="YOUR_URL">Profile</a>
-Email: ........ <a href="mailto:YOUR_EMAIL">Email Address</a>
+Contact ─────────────────────────
 </pre>
 
-</td>
-</tr>
-</table>
+<code>Portfolio: .... <a href="YOUR_URL">Website</a></code><br>
+<code>LinkedIn: ..... <a href="YOUR_URL">Profile</a></code><br>
+<code>Twitter: ...... <a href="YOUR_URL">Profile</a></code><br>
+<code>Email: ........ <a href="mailto:YOUR_EMAIL">Email Address</a></code><br>
+
+<br clear="left">
